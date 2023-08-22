@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Selamat Datang!</title>
+</head>
+<body style="background-color:#A8FFCC;">
+    <h1>Selamat Datang!</h1>
+
+<h2 style="background-color: green; padding:5px; border: 2px solid black;">Wali Kelas</h2>
+<ul style="background-color: cyan; padding: 5px; border: 2px solid blue;">
+    <l>name###</l>
+</ul>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Peraturan Kelas</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            border: 2px solid black;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: green;
+        }
+        td {
+            background-color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="background-color: green; padding: 5px; border: 2px solid black;"
+    >Peraturan Kelas</h2>
+    <table>
+        <tr>
+            <th>No</th>
+            <th>Peraturan</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Jaga kerapihan kelas.</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Dengarkan dengan baik saat guru berbicara.</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Tepati waktu datang ke kelas.</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Menghormati dan menghargai guru dan sesama teman Contohnya: (mengucapkan terimakasih,maaf,dan tolong)</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Wajib menyapa guru saat masuk ke dalam kelas.</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Wajib meminta izin kepada guru saat keluar kelas.</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Wajib membayar kas 2k/Minggu (jika tidak membayar lebih dari 1 Minggu denda 1k).</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Wajib melaksanakan piket kelas jika tidak melakukan tanggung jawab denda 5k.</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>Merusak fasilitas kelas denda 20k.</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>Tidak berisik saat pelajaran berlangsung.</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>Tidak boleh makan saat jam pelajaran berlangsung (kecuali jika diizinkan oleh guru yang sedang mengajar atau saat guru tidak masuk kelas).</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+
+
+<h2 style="background-color: green; padding: 5px; border: 2px solid black;">Pengurus kelas</h2>
+<html>
+<head>
+    <title>Daftar Pengurus Kelas</title>
+    <style>
+        table    {
+            border-collapse: collapse;
+            width: 100%;
+            border: 2px solid black;
+        }
+        th, td {
+          border: 1px solid black;
+          padding:8px;
+          text-align: left;
+        }
+        th {
+            background-color: green;
+        }
+        td {
+            background-color:cyan;
+        }     
+    </style>
+</head>
+<body>
+
+    <table>
+        <tr>
+            <th>no</th>
+            <th>Daftar Pengurus</th>
+            <th>Nama</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Ketua Kelas</td>
+            <td>name###</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Wakil Ketua</td>
+            <td>name###</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Sekertaris 1</td>
+            <td>name###</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Sekertaris 2</td>
+            <td>name##</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Bendahara 1</td>
+            <td>name###</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Bendahara 2</td>
+            <td>name###</td>
+        </tr>
+
+
+
+
+
